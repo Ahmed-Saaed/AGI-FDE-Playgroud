@@ -1,6 +1,28 @@
+# Local environment and credentials
 .env
 .env.*
 !.env.example
+!.env.sample
+key.txt
+
+# Python environments and generated files
+.venv/
+venv/
+virtualenv/
 __pycache__/
-.ipynb_checkpoints/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+ipynb_checkpoints/
+
+# Model and dependency caches
+.cache/
+.huggingface/
+hf_cache/
+model_cache/
+.torch/
+node_modules/
